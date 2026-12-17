@@ -1,0 +1,51 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Environment files and secrets
+.env
+.env.*
+!.env_example
+!.env.example
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Test, type-checker, and linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated exports and logs
+*.xlsx
+*.log
+backend/data/*.xlsx
+backend/data/*.csv
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node.js and Next.js build artifacts
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+frontend/.turbo/
+frontend/coverage/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# npm/yarn/pnpm caches and logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel
+.env*.local
